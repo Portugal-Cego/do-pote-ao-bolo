@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Pote ao Bolo · Bolos gourmet por encomenda em Lisboa e Sintra</title>
+<meta name="description" content="Bolos gourmet por encomenda em Lisboa e Sintra. Seis sabores delicados, montados camada a camada em caixa de acrílico transparente. Encomendas pelo WhatsApp 938 180 181.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23faf6ee'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='Georgia,serif' fill='%23a8801f'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#faf6ee; --ivory2:#f3ecdd; --ink:#2b2118; --ink2:#5c4f3d;
+  --gold:#a8801f; --gold2:#c9a227; --line:#e2d7bf; --card:#fffdf8;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* ---------- nav ---------- */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:32px;
+  background:rgba(250,246,238,.88);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;
+  padding:10px 28px;box-shadow:0 8px 32px rgba(43,33,24,.08);white-space:nowrap}
+nav .brand{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+nav .links{display:flex;gap:24px}
+nav .links a{text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);transition:color .3s var(--ease)}
+nav .links a:hover{color:var(--gold)}
+nav .cta{background:var(--ink);color:var(--ivory);padding:8px 18px;border-radius:999px;text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;transition:transform .3s var(--ease),background .3s var(--ease)}
+nav .cta:hover{background:var(--gold);transform:scale(1.03)}
+nav .cta:active{transform:scale(.98)}
+@media(max-width:760px){nav .links{display:none}nav{gap:16px;padding:8px 18px}}
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px;padding:130px 0 72px}
+.hero .kicker{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.hero h1{font-size:clamp(44px,6vw,76px);line-height:1.02;text-wrap:balance;background:linear-gradient(90deg,#2b2118,#6d5836);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{margin:24px 0 32px;font-size:19px;color:var(--ink2);max-width:520px;text-wrap:pretty}
+.btn{display:inline-block;background:var(--ink);color:var(--ivory);text-decoration:none;padding:16px 32px;border-radius:999px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transition:transform .5s var(--ease),background .3s var(--ease)}
+.btn:hover{background:var(--gold);transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.hero .proof{margin-top:20px;font-size:14px;color:var(--ink2);letter-spacing:.06em}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 16px 16px;box-shadow:0 32px 64px rgba(43,33,24,.18)}
+.hero figcaption{position:absolute;bottom:20px;left:20px;background:rgba(250,246,238,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:10px 18px;font-family:'Cormorant Garamond',serif;font-size:18px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:110px}.hero figure img{aspect-ratio:4/3.4}}
+/* ---------- sections ---------- */
+section{padding:96px 0}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head .kicker{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.sec-head h2{font-size:clamp(34px,4vw,48px);line-height:1.08;text-wrap:balance}
+.sec-head p{margin-top:16px;color:var(--ink2);font-size:17px;text-wrap:pretty}
+/* tagline reveal */
+.tagline{background:var(--ivory2);text-align:center}
+.tagline p{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4.4vw,52px);line-height:1.25;max-width:880px;margin:0 auto;text-wrap:balance}
+.tagline .w{opacity:.28;transition:opacity .6s var(--ease),color .6s var(--ease)}
+.tagline .w.on{opacity:1;color:var(--gold)}
+/* flavours */
+.flavours{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:960px){.flavours{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.flavours{grid-template-columns:1fr}}
+.flavour{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.flavour:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(43,33,24,.10)}
+.flavour .num{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold);letter-spacing:.2em}
+.flavour h3{font-size:28px;margin:8px 0 4px}
+.flavour .combo{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:var(--gold);margin-bottom:16px}
+.flavour .layers{font-size:14.5px;color:var(--ink2);border-top:1px solid var(--line);padding-top:16px}
+.flavour .layers b{font-weight:500;color:var(--ink)}
+.flavour .note{margin-top:12px;font-size:14.5px}
+/* format band */
+.format{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:860px){.format{grid-template-columns:1fr}}
+.format img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 24px 48px rgba(43,33,24,.14)}
+.format ul{list-style:none;margin-top:24px}
+.format li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16.5px}
+.format li b{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;display:block}
+/* video band */
+.videoband{padding:0}
+.videoband video{width:100%;height:52vh;object-fit:cover;display:block}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid var(--line);border-radius:16px;padding:32px;background:var(--card)}
+.step .n{font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--gold2);line-height:1}
+.step h3{font-size:24px;margin:12px 0 8px}
+.step p{color:var(--ink2);font-size:15.5px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:960px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.gallery figure{border-radius:12px;overflow:hidden;cursor:pointer}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s var(--ease)}
+.gallery figure:hover img{transform:scale(1.05)}
+/* brand */
+.brand-sec{background:var(--ivory2)}
+.brand-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+@media(max-width:860px){.brand-grid{grid-template-columns:1fr}}
+.brand-grid img{border-radius:16px;box-shadow:0 24px 48px rgba(43,33,24,.14);width:100%}
+/* faq */
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{font-family:'Cormorant Garamond',serif;font-size:22px;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin-top:10px;color:var(--ink2);font-size:16px}
+/* final cta */
+.final{background:var(--ink);color:var(--ivory);text-align:center}
+.final h2{font-size:clamp(34px,4.6vw,56px);text-wrap:balance}
+.final p{color:#cfc3ab;margin:16px auto 32px;max-width:520px;text-wrap:pretty}
+.final .btn{background:var(--gold);color:#fff}
+.final .btn:hover{background:var(--gold2)}
+footer{padding:40px 0;text-align:center;color:var(--ink2);font-size:14px}
+footer a{color:var(--gold);text-decoration:none}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(20,15,8,.92);display:none;align-items:center;justify-content:center;z-index:90;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:min(92vw,640px);max-height:86vh;border-radius:12px}
+.lb button{position:absolute;top:20px;right:24px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .tagline .w{opacity:1}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navegação principal">
+  <a class="brand" href="#topo">Do Pote ao Bolo</a>
+  <div class="links">
+    <a href="#sabores">Sabores</a>
+    <a href="#formato">O formato</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#perguntas">Perguntas</a>
+  </div>
+  <a class="cta" href="https://wa.me/351938180181?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20bolo.">Encomendar</a>
+</nav>
+
+<main id="topo">
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <p class="kicker">Bolos gourmet · Lisboa e Sintra</p>
+        <h1>Bolos por encomenda, camada a camada</h1>
+        <p class="sub">Seis sabores delicados, montados à mão em caixa de acrílico transparente, com a fruta envolvida nos cremes e as camadas à vista de quem recebe.</p>
+        <a class="btn" href="https://wa.me/351938180181?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20bolo.">Encomendar pelo WhatsApp</a>
+        <p class="proof">Encomendas pelo WhatsApp 938 180 181 · @dopoteaobolo.lx</p>
+      </div>
+      <figure>
+        <img src="assets/hero.jpg" alt="Bolo amarelo com rosas frescas, da Do Pote ao Bolo">
+        <figcaption>Feitos à mão, um a um</figcaption>
+      </figure>
+    </header>
+  </div>
+
+  <section class="tagline" aria-label="Frase da marca">
+    <div class="wrap">
+      <p id="taglineText">Do pote ao bolo, cada camada é pensada para ser vista, cortada e partilhada à mesa.</p>
+    </div>
+  </section>
+
+  <section id="sabores">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">A coleção</p>
+        <h2>Seis sabores gourmet</h2>
+        <p>Cada bolo segue a mesma arquitetura: massa, recheio, massa, recheio e decoração. Sem chantilly, exceto no bolo de pudim.</p>
+      </div>
+      <div class="flavours">
+        <article class="flavour rv">
+          <p class="num">01</p><h3>Amêndoa Dourada</h3>
+          <p class="combo">Amêndoa, doce de ovos e maçã com canela</p>
+          <p class="layers"><b>Camadas</b><br>Massa de amêndoas · Doce de ovos · Massa de amêndoas · Diplomata com canela e maçã</p>
+          <p class="note">Clássico português, quente e delicado.</p>
+        </article>
+        <article class="flavour rv">
+          <p class="num">02</p><h3>Veludo de Framboesa</h3>
+          <p class="combo">Red velvet, brigadeiro branco e framboesa</p>
+          <p class="layers"><b>Camadas</b><br>Massa red velvet · Brigadeiro branco com framboesa · Massa red velvet · Diplomata clássico com morangos</p>
+          <p class="note">Doce e aveludado, com a acidez da framboesa a equilibrar.</p>
+        </article>
+        <article class="flavour rv">
+          <p class="num">03</p><h3>Noite de Cacau</h3>
+          <p class="combo">Chocolate, cacau e frutos vermelhos</p>
+          <p class="layers"><b>Camadas</b><br>Massa de chocolate · Brigadeiro tradicional com amoras · Massa de chocolate · Diplomata com cacau e framboesa</p>
+          <p class="note">Intenso, mas leve no final graças aos frutos vermelhos.</p>
+        </article>
+        <article class="flavour rv">
+          <p class="num">04</p><h3>Brisa de Manga e Maracujá</h3>
+          <p class="combo">Manga cristal e maracujá</p>
+          <p class="layers"><b>Camadas</b><br>Massa branca · Cristal mango com manga · Massa branca · Diplomata clássico com maracujá</p>
+          <p class="note">Tropical, fresco e delicado.</p>
+        </article>
+        <article class="flavour rv">
+          <p class="num">05</p><h3>Branco da Serra</h3>
+          <p class="combo">Requeijão de ovelha, iogurte grego e frutos vermelhos</p>
+          <p class="layers"><b>Camadas</b><br>Massa de amêndoas · Requeijão de ovelha com iogurte grego · Massa de amêndoas · Geleia de frutos vermelhos</p>
+          <p class="note">Gourmet, fresco e pouco doce.</p>
+        </article>
+        <article class="flavour rv">
+          <p class="num">06</p><h3>Pérola de Coco</h3>
+          <p class="combo">Beijinho de coco e maracujá</p>
+          <p class="layers"><b>Camadas</b><br>Massa branca · Beijinho com coco · Massa branca · Diplomata clássico com maracujá</p>
+          <p class="note">Cremoso, com o maracujá a cortar o doce do coco.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="formato" style="padding-top:0">
+    <div class="wrap format">
+      <img class="rv" src="assets/camadas.jpg" alt="Fatia de bolo com as camadas visíveis">
+      <div class="rv">
+        <p class="kicker" style="font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">O formato</p>
+        <h2 style="font-size:clamp(30px,3.6vw,42px);line-height:1.1">Montado para ser visto de lado</h2>
+        <ul>
+          <li><b>Caixa de acrílico transparente</b>O bolo chega numa caixa justa e transparente, com as camadas visíveis de todos os lados.</li>
+          <li><b>Fruta envolvida nos cremes</b>A fruta entra em pedaços pequenos, imersa nos recheios, nunca espetada por fora.</li>
+          <li><b>Sem chantilly</b>Os recheios são cremes diplomata, brigadeiros e geleias. Chantilly, só no bolo de pudim.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="videoband" aria-label="Vídeo">
+    <video src="assets/video.mp4" autoplay muted loop playsinline></video>
+  </section>
+
+  <section id="como">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Encomendar</p>
+        <h2>Como funciona</h2>
+      </div>
+      <div class="steps">
+        <div class="step rv"><p class="n">1</p><h3>Escolha o sabor</h3><p>Um dos seis sabores da coleção, ou uma combinação a combinar na conversa.</p></div>
+        <div class="step rv"><p class="n">2</p><h3>Fale connosco no WhatsApp</h3><p>Diga a data e para quantas pessoas é. Confirmamos disponibilidade e todos os detalhes consigo.</p></div>
+        <div class="step rv"><p class="n">3</p><h3>Levante o bolo</h3><p>O bolo é preparado para a sua data e levantado em Lisboa ou Sintra, na sua caixa de acrílico.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Galeria</p>
+        <h2>Trabalhos reais</h2>
+        <p>Bolos e edições especiais que já saíram da nossa cozinha.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/galeria-chocolate.jpg" alt="Bolo de chocolate com topper de aniversário" loading="lazy"></figure>
+        <figure><img src="assets/galeria-benfica.jpg" alt="Bolo temático de aniversário com emblema desportivo" loading="lazy"></figure>
+        <figure><img src="assets/galeria-azul.jpg" alt="Bolo branco e azul com topper dourado de aniversário" loading="lazy"></figure>
+        <figure><img src="assets/galeria-borboletas.jpg" alt="Bolo com borboletas azuis e números de aniversário" loading="lazy"></figure>
+        <figure><img src="assets/galeria-ovos-mao.jpg" alt="Ovos de chocolate recheados empilhados na mão" loading="lazy"></figure>
+        <figure><img src="assets/galeria-ovos.jpg" alt="Ovos de colher variados em tabuleiro" loading="lazy"></figure>
+        <figure><img src="assets/galeria-ovos-morango.jpg" alt="Ovos de colher com morangos frescos" loading="lazy"></figure>
+        <figure><img src="assets/hero.jpg" alt="Bolo amarelo com rosas frescas" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-sec">
+    <div class="wrap brand-grid">
+      <img class="rv" src="assets/cartao.jpg" alt="Cartão original da Do Pote ao Bolo">
+      <div class="rv">
+        <p class="kicker" style="font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">A marca</p>
+        <h2 style="font-size:clamp(30px,3.6vw,42px);line-height:1.1">Do Pote ao Bolo</h2>
+        <p style="margin-top:16px;color:var(--ink2);font-size:17px">Bolos gourmet por encomenda em Lisboa e Sintra, assinados por Karolline Gomes. Acompanhe os bastidores e as novidades no Instagram <a href="https://www.instagram.com/dopoteaobolo.lx/" style="color:var(--gold)">@dopoteaobolo.lx</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="perguntas">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Perguntas</p>
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq rv">
+        <details><summary>Como faço uma encomenda?</summary><p>Pelo WhatsApp 938 180 181 ou por mensagem no Instagram @dopoteaobolo.lx. Diga o sabor, a data e para quantas pessoas é.</p></details>
+        <details><summary>Os bolos têm chantilly?</summary><p>Não usamos chantilly nos recheios. A única exceção é o bolo de pudim.</p></details>
+        <details><summary>Como é apresentado o bolo?</summary><p>Numa caixa de acrílico transparente e justa, com as camadas visíveis de lado e a fruta envolvida nos cremes.</p></details>
+        <details><summary>Onde posso levantar o bolo?</summary><p>Em Lisboa ou Sintra. Os detalhes combinam se na conversa da encomenda.</p></details>
+        <details><summary>Fazem bolos temáticos de aniversário?</summary><p>Sim. Além da coleção de seis sabores, fazemos bolos de aniversário personalizados, como os da galeria.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap rv">
+      <h2>O próximo bolo pode ser o seu</h2>
+      <p>Conte nos a data e a ocasião. Tratamos do sabor, das camadas e da caixa.</p>
+      <a class="btn" href="https://wa.me/351938180181?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20bolo.">Encomendar pelo WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Do Pote ao Bolo · Lisboa e Sintra · WhatsApp <a href="https://wa.me/351938180181">938 180 181</a> · <a href="https://www.instagram.com/dopoteaobolo.lx/">@dopoteaobolo.lx</a></p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Fotografia ampliada">
+  <button id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+// Scroll reveals (IntersectionObserver, base curve)
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// Tagline word-by-word reveal
+const tg=document.getElementById('taglineText');
+const words=tg.textContent.trim().split(/\s+/);
+tg.setAttribute('aria-label',tg.textContent.trim());
+tg.innerHTML=words.map(w=>'<span class="w" aria-hidden="true">'+w+'</span>').join(' ');
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduced){tg.querySelectorAll('.w').forEach(w=>w.classList.add('on'))}
+else{
+  const spans=tg.querySelectorAll('.w');
+  const io2=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){spans.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),i*90));io2.disconnect()}})},{threshold:.4});
+  io2.observe(tg);
+}
+// Lightbox
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
+document.querySelectorAll('.gallery figure').forEach(f=>{f.addEventListener('click',()=>{const img=f.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lb.classList.add('open')})});
+document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
